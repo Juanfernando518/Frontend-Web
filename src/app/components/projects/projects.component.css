@@ -1,0 +1,208 @@
+.projects-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem;
+  border: 2px solid #6c63ff;
+  background: transparent;
+  color: #6c63ff;
+  border-radius: 2rem;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-bottom: 1.5rem;
+}
+
+.btn-back:hover {
+  background: #6c63ff;
+  color: #fff;
+}
+
+.person-header {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.person-name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 0.5rem;
+}
+
+.person-profession {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: #555;
+  margin: 0 0 0.75rem;
+}
+
+.person-profession svg {
+  color: #6c63ff;
+  flex-shrink: 0;
+}
+
+.person-bio {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+.person-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #f0f0f5;
+  color: #555;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon:hover {
+  background: #6c63ff;
+  color: #fff;
+}
+
+.social-icon svg {
+  fill: currentColor;
+}
+
+.filter-bar {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-input-group label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.filter-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.filter-controls input {
+  padding: 0.55rem 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  width: 160px;
+  transition: border-color 0.3s ease;
+  outline: none;
+}
+
+.filter-controls input:focus {
+  border-color: #6c63ff;
+}
+
+.btn {
+  padding: 0.55rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-filter {
+  background: #6c63ff;
+  color: #fff;
+}
+
+.btn-filter:hover {
+  background: #5a52e0;
+}
+
+.btn-clear {
+  background: #f0f0f5;
+  color: #555;
+}
+
+.btn-clear:hover {
+  background: #e0e0e5;
+}
+
+.filter-label {
+  display: inline-block;
+  margin-top: 0.75rem;
+  font-size: 0.85rem;
+  color: #6c63ff;
+  font-weight: 500;
+  background: rgba(108, 99, 255, 0.08);
+  padding: 0.35rem 0.75rem;
+  border-radius: 1rem;
+}
+
+.loading,
+.empty-state,
+.error-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #666;
+}
+
+.empty-state svg,
+.error-state svg {
+  margin-bottom: 1rem;
+}
+
+.empty-state p {
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.error-state h2 {
+  font-size: 1.3rem;
+  color: #dc3545;
+  margin: 0 0 0.5rem;
+}
+
+.error-state p {
+  font-size: 0.95rem;
+  color: #666;
+  margin: 0 0 1.5rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}

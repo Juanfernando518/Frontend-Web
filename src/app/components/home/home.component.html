@@ -1,0 +1,36 @@
+<div class="home-container">
+  <header class="home-header">
+    <h1>Listado de Personas</h1>
+    <div class="filter-toggle">
+      <button class="toggle-btn" [class.active]="showOnlyActive" (click)="toggleFilter()">
+        {{ showOnlyActive ? 'Mostrar todas las personas' : 'Mostrar solo personas activas' }}
+      </button>
+    </div>
+  </header>
+
+  @if (loading) {
+    <div class="loading">
+      <p>Cargando personas...</p>
+    </div>
+  } @else if (persons.length === 0) {
+    <div class="empty-state">
+      <p>No se encontraron personas.</p>
+    </div>
+  } @else {
+    <div class="cards-grid">
+      @for (person of persons; track person.id) {
+        <app-person-card
+          [person]="person"
+          (viewProjects)="verProyectos($event)"
+          (toggleActive)="toggleActive($event)"
+        />
+      }
+    </div>
+  }
+
+  @if (showToast) {
+    <div class="toast">
+      {{ toastMessage }}
+    </div>
+  }
+</div>
